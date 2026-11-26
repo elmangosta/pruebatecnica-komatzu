@@ -1,0 +1,23 @@
+services:
+  backend:
+    build:
+      context: ./BackEnd
+      dockerfile: Dockerfile
+    container_name: pruebatecnica-backend
+    ports:
+      - "5085:8080"
+    environment:
+      - DATA_DIR=/data
+      - ASPNETCORE_ENVIRONMENT=Development
+    volumes:
+      - ./data:/data
+
+  frontend:
+    build:
+      context: ./FrontEnd
+      dockerfile: Dockerfile
+    container_name: pruebatecnica-frontend
+    ports:
+      - "4200:4200"
+    depends_on:
+      - backend

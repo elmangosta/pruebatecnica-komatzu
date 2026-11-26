@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "Ana García x",
+    "email": "ana.garcia@ejemplo.com",
+    "role": "ADMIN",
+    "active": true
+  },
+  {
+    "id": 2,
+    "name": "Carlos López",
+    "email": "carlos.lopez@ejemplo.com",
+    "role": "USER",
+    "active": true
+  },
+  {
+    "id": 3,
+    "name": "María Fernández",
+    "email": "maria.fernandez@ejemplo.com",
+    "role": "USER",
+    "active": true
+  },
+  {
+    "id": 4,
+    "name": "Mauricio",
+    "email": "emal@fff.cl",
+    "role": "ADMIN",
+    "active": true
+  },
+  {
+    "id": 5,
+    "name": "Jauan Pérez",
+    "email": "jjjdd@cl.cl",
+    "role": "USER",
+    "active": true
+  }
+]

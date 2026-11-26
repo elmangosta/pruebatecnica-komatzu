@@ -1,0 +1,112 @@
+[
+  {
+    "date": "2026-11-01T10:00:00Z",
+    "action": "USER_CREATED",
+    "userId": 1
+  },
+  {
+    "date": "2026-11-02T11:30:00Z",
+    "action": "USER_CREATED",
+    "userId": 2
+  },
+  {
+    "date": "2026-11-03T09:15:00Z",
+    "action": "USER_CREATED",
+    "userId": 3
+  },
+  {
+    "date": "2026-11-26T17:52:37.401552Z",
+    "action": "USER_CREATED",
+    "userId": 4
+  },
+  {
+    "date": "2026-11-26T18:33:59.489112Z",
+    "action": "USER_UPDATED",
+    "userId": 1
+  },
+  {
+    "date": "2026-11-26T18:35:05.741686Z",
+    "action": "USER_UPDATED",
+    "userId": 3
+  },
+  {
+    "date": "2026-11-26T18:35:14.201866Z",
+    "action": "USER_DELETED",
+    "userId": 4
+  },
+  {
+    "date": "2026-11-26T18:35:22.785142Z",
+    "action": "USER_DELETED",
+    "userId": 3
+  },
+  {
+    "date": "2026-11-26T18:35:38.117716Z",
+    "action": "USER_DELETED",
+    "userId": 2
+  },
+  {
+    "date": "2026-11-26T18:35:41.545760Z",
+    "action": "USER_DELETED",
+    "userId": 1
+  },
+  {
+    "date": "2026-11-26T19:17:48.372835Z",
+    "action": "USER_UPDATED",
+    "userId": 1
+  },
+  {
+    "date": "2026-11-26T19:17:49.857978Z",
+    "action": "USER_UPDATED",
+    "userId": 2
+  },
+  {
+    "date": "2026-11-26T19:17:50.672951Z",
+    "action": "USER_UPDATED",
+    "userId": 3
+  },
+  {
+    "date": "2026-11-26T19:17:51.258083Z",
+    "action": "USER_UPDATED",
+    "userId": 4
+  },
+  {
+    "date": "2026-11-26T19:30:06.919545Z",
+    "action": "USER_CREATED",
+    "userId": 5
+  },
+  {
+    "date": "2026-11-26T19:30:16.506289Z",
+    "action": "USER_UPDATED",
+    "userId": 5
+  },
+  {
+    "date": "2026-11-26T19:30:23.910380Z",
+    "action": "USER_DELETED",
+    "userId": 5
+  },
+  {
+    "date": "2026-11-26T19:30:25.229889Z",
+    "action": "USER_UPDATED",
+    "userId": 5
+  },
+  {
+    "date": "2026-11-26T19:33:21.667243Z",
+    "action": "USER_DELETED",
+    "userId": 1
+  },
+  {
+    "date": "2026-11-26T19:33:22.291892Z",
+    "action": "USER_UPDATED",
+    "userId": 1
+  },
+  {
+    "date": "2026-11-26T19:33:38.693723Z",
+    "action": "USER_DELETED",
+    "userId": 1
+  },
+  {
+    "date": "2026-11-26T19:33:42.996971Z",
+    "action": "USER_REACTIVATED",
+    "userId": 1
+  }
+]

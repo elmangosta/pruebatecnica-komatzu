@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# Artefactos locales de herramientas (.NET / NuGet)
+.local/
+Library/
+
+# Archivos temporales de Office
+~$*
+
+# Caché local de paquetes NuGet
+.nuget/

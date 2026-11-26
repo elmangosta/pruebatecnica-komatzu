@@ -1,0 +1,36 @@
+@host = http://localhost:5085
+
+GET {{host}}/health
+
+###
+GET {{host}}/api/users
+
+###
+QUERY {{host}}/api/users
+Content-Type: application/json
+
+{ "name": "ana", "email": "", "role": "ADMIN", "active": true }
+
+###
+GET {{host}}/api/users/1
+
+###
+GET {{host}}/api/users/1/audit
+
+###
+POST {{host}}/api/users
+Content-Type: application/json
+
+{ "name": "Usuario de prueba", "email": "usuario@ejemplo.com", "role": "USER", "active": true }
+
+###
+PUT {{host}}/api/users/1
+Content-Type: application/json
+
+{ "name": "Ana García", "email": "ana.garcia@ejemplo.com", "role": "ADMIN", "active": true }
+
+###
+DELETE {{host}}/api/users/2
+
+###
+GET {{host}}/api/audit
